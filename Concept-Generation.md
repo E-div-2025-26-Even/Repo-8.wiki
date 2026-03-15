@@ -11,7 +11,7 @@ Functions from User and Designer Perspectives
 | 5  | Ensure baby safety              | Maintain structural stability and balance |
 
 
-### Activity – 3: Morphological Chart
+4.2: Morphological Chart
 
 | Serial No. | Subfunctions                      | Means 1                    | Means 2                  | Means 3                        | Means 4                         | Means 5                    |
 | ---------- | --------------------------------- | -------------------------- | ------------------------ | ------------------------------ | ------------------------------- | -------------------------- |
