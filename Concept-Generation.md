@@ -27,13 +27,12 @@ Functions from User and Designer Perspectives
 ```
 CONCEPT DESIGN
 
-| Serial No. | Subfunctions                      | Concept 1                    | Concept 2                  | Concept 3                        | Concept 4                         | Concept 5                    |
-|------------|----------------------------------|------------------------------|----------------------------|----------------------------------|----------------------------------|------------------------------|
-| 1          | Detect crying and movement       | Microphone sensor            | Sound level sensor         | Motion sensor (PIR)              | Pressure / load sensor           | Sound sensor                 |
-| 2          | Monitor temperature              | Infrared temperature sensor  | Thermistor sensor          | Digital temperature sensor       | Smart thermostat module          | Temperature sensor (DHT11)   |
-| 3          | Automatic cradle rocking         | Pendulum rocking mechanism   | Servo motor system         | Spring-based rocking mechanism   | Electric motor mechanism         | DC motor                     |
-| 4          | Monitor sleep status             | Motion sensor                | Camera monitoring system   | Pressure / mattress sensor       | Sound sensor or microphone       | Motion sensor                |
-| 5          | Maintain stable sleeping position| Adjustable cradle base       | Side support cushion       | Safety harness / belt            | Anti-slip mattress surface       | Memory foam mattress         |
-| 6          | Send sound alerts                | Buzzer alarm                 | Speaker system             | Alarm module                     | Mobile phone notification sound  | Buzzer                       |
-| 7          | Detect surrounding noise level   | Sound sensor module          | Microphone sensor          | Decibel meter sensor             | Audio processing module          | Microphone sensor            |
+Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5
+1 | Detect crying and movement | Microphone sensor | Sound level sensor | Motion sensor (PIR) | Pressure/load sensor | Sound Sensor
+2 | Monitor temperature | Infrared temperature sensor | Thermistor sensor | Digital temperature sensor | Smart thermostat module | Temperature Sensor (DHT11)
+3 | Automatic cradle rocking | Pendulum rocking mechanism | Servo motor system | Spring-based rocking mechanism | Electric motor mechanism | DC Motor
+4 | Monitor sleep status | Motion sensor | Camera monitoring system | Pressure/mattress sensor | Sound sensor or microphone | Motion Sensor
+5 | Maintain stable sleeping position | Adjustable cradle base | Side support cushion | Safety harness/belt | Anti-slip mattress surface | Memory Foam Mattress
+6 | Send sound alerts | Buzzer alarm | Speaker system | Alarm module | Mobile phone notification sound | Buzzer
+7 | Detect surrounding noise level | Sound sensor module | Microphone sensor | Decibel meter sensor | Audio processing module | Microphone Sensor
 ```
