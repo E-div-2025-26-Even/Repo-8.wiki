@@ -54,15 +54,7 @@ A morphological chart is used to identify different possible solutions for each 
 |6|Send sound alerts|Buzzer alarm|Speaker system|Alarm module|Mobile phone notification sound|
 |7|Detect surrounding noise level|Sound sensor module|Microphone sensor|Decibel meter sensor|Audio processing module|
 
-## Morphological Chart Diagram
-![alt](url)
-Add your morphological chart image below:
-![alt](url)
-```text
-![Morphological Chart](images/C:\Users\DELL\Pictures\exploration.mar.jpg)
-```![alt](url)
 
----
 
 # 3. Concept Design
 
