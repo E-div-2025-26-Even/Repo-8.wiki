@@ -99,15 +99,7 @@ Smart Baby Monitoring and Safety Cradle
     └── Mobile Notification
 ```
 
-## Function Tree Diagram
 
-Add your function tree diagram image below:
-
-```text
-![Function Tree](images/C:\Users\DELL\Pictures\functiontree.jpg)
-```
-
----
 
 # Explanation of Concept Generation
 
