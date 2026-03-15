@@ -1,1 +1,0 @@
-[Morphological chart]("C:\Users\DELL\Pictures\exploration.mar.jpg")
