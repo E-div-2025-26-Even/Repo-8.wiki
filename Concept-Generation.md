@@ -1,6 +1,6 @@
-##4.1 Establishing functions
+4.1 Establishing functions
 
-##Functions from User and Designer Perspectives  
+Functions from User and Designer Perspectives  
 
 | No | Functions from User Perspective | Functions from Designer Perspective       |
 | -- | ------------------------------- | ----------------------------------------- |
