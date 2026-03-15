@@ -1,4 +1,4 @@
-```id="9wnb5h"
+```
 | No | Functions from User Perspective | Functions from Designer Perspective |
 |----|---------------------------------|------------------------------------|
 | 1  | Know baby status                | Detect crying and movement using sensors |
@@ -7,3 +7,4 @@
 | 4  | Receive alerts                  | Trigger notification systems |
 | 5  | Ensure baby safety              | Maintain structural stability and balance |
 ```
+
