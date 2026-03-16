@@ -55,6 +55,9 @@ A morphological chart is used to identify different possible solutions for each 
 |7|Detect surrounding noise level|Sound sensor module|Microphone sensor|Decibel meter sensor|Audio processing module|
 
 
+
+
+
 # 3.Function Tree:
 <img width="1011" height="499" alt="Screenshot 2026-03-15 230631" src="https://github.com/user-attachments/assets/c4c1fa6b-6085-4831-aac9-84a484c3adbe" />
 
