@@ -68,36 +68,9 @@ A morphological chart is used to identify different possible solutions for each 
 |6|Send sound alerts|Buzzer alarm|Speaker system|Alarm module|Mobile phone notification sound|
 |7|Detect surrounding noise level|Sound sensor module|Microphone sensor|Decibel meter sensor|Audio processing module|
 
----
 
-# 4. Function Tree
+<img width="1913" height="906" alt="Screenshot 2026-03-15 220122" src="https://github.com/user-attachments/assets/8e383f71-7424-42c5-bbae-bd71c612534d" />
 
-```
-Smart Baby Monitoring and Safety Cradle
-│![alt](url)
-├── Monitor Baby Condition
-│   ├── Detect Crying
-│   └── Detect Movement
-│
-├── Maintain Comfortable Environment
-│   ├── Monitor Temperature
-│   └── Monitor Noise Level
-│
-├── Automatic Cradle Rocking
-│   └── Control Motor Mechanism
-│
-├── Monitor Baby Sleep Status
-│   ├── Detect Sleep Pattern
-│   └── Detect Mattress Movement
-│
-├── Ensure Baby Safety
-│   ├── Maintain Stable Structure
-│   └── Provide Safety Support
-│
-└── Alert Parents
-    ├── Sound Alarm
-    └── Mobile Notification
-```
 
 
 
